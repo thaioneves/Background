@@ -1,0 +1,62 @@
+body{
+    background: linear-gradient(to right, rgb(223, 223, 223), rgb(204, 122, 204));
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 100vh;
+}
+.login-box{
+    background: white;
+    padding: 35px 35px;
+    border-radius: 20px;
+    text-align: center;
+    width: 320px;
+}
+ 
+.profile{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin: 0 auto 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+}
+.profile img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+h2{
+    color: black;
+    font-family: bold;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+.input-group{
+    text-align: left;
+    margin-bottom: 20px;
+}
+.input-group label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+}
+.input-group input{
+    width: 100px;
+    padding: 12px;
+    border-radius: 15px;
+    font-size: 14px;
+}
+button{
+    color: rgb(0, 0, 0);
+    width: 100%;
+    padding: 14px;
+    border: line;
+    font-size: 16px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+ 
+}
